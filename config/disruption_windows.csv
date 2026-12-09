@@ -1,0 +1,7 @@
+event_id,event_name,start_month,end_month,rationale,source_to_verify
+shutdown_2013,October 2013 federal government shutdown,2013-10,2013-10,WPSR release not published and makeup release delayed,EIA archive and contemporaneous reporting
+harvey_2017,Hurricane Harvey,2017-08,2017-09,Gulf Coast refinery and logistics disruption,EIA Today in Energy or equivalent primary source
+covid_2020,Covid demand collapse,2020-03,2020-06,Demand and operations shock,EIA documentation
+laura_2020,Hurricane Laura,2020-08,2020-09,Gulf Coast disruption,EIA Today in Energy or equivalent primary source
+uri_2021,Winter Storm Uri,2021-02,2021-02,Texas freeze and energy-system disruption,EIA documentation
+ida_2021,Hurricane Ida,2021-08,2021-09,Gulf Coast disruption,EIA Today in Energy or equivalent primary source

@@ -1,0 +1,16 @@
+series_id,product,geography,candidate_source,longest_continuous_complete_months,complete_chain_months,freeze_threshold_months,exclusion_reason
+crude_production_us,Crude oil production,US,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+propane_propylene_stocks_padd4,Propane/propylene stocks,PADD 4,config/series_scope.csv,0,0,120,Not separately published in weekly WPSR; replaced by propane_propylene_stocks_padd45.
+propane_propylene_stocks_padd5,Propane/propylene stocks,PADD 5,config/series_scope.csv,0,0,120,Not separately published in weekly WPSR; replaced by propane_propylene_stocks_padd45.
+refinery_crude_inputs_padd1,Refinery crude oil inputs,PADD 1,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_crude_inputs_padd2,Refinery crude oil inputs,PADD 2,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_crude_inputs_padd3,Refinery crude oil inputs,PADD 3,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_crude_inputs_padd4,Refinery crude oil inputs,PADD 4,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_crude_inputs_padd5,Refinery crude oil inputs,PADD 5,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_crude_inputs_us,Refinery crude oil inputs,US,config/series_scope.csv,0,0,120,Not in expanded stock extraction; flow averaging and basis alignment remain a separate feasibility stage.
+refinery_utilization_padd1,Refinery utilization,PADD 1,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.
+refinery_utilization_padd2,Refinery utilization,PADD 2,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.
+refinery_utilization_padd3,Refinery utilization,PADD 3,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.
+refinery_utilization_padd4,Refinery utilization,PADD 4,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.
+refinery_utilization_padd5,Refinery utilization,PADD 5,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.
+refinery_utilization_us,Refinery utilization,US,config/series_scope.csv,0,0,120,Blocked for headline scope: no verified first-release PSM archive table or PSA Volume 2 final table.

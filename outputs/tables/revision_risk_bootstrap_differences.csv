@@ -1,0 +1,13 @@
+leg,comparison,metric,difference,ci_lower_95,ci_upper_95,bootstrap_iterations,cluster,n_months
+weekly_to_psm,ridge_logistic_minus_zero,signed_mae_pct,-0.1969621532681081,-0.28008446946913207,-0.11629571717036137,2000,data_month,72
+weekly_to_psm,ridge_logistic_minus_zero,heavy_brier,-0.03409598649055883,-0.0400117226404437,-0.02842748513809158,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_zero,signed_mae_pct,-0.1622874851376448,-0.25804583988446395,-0.07035632111947138,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_zero,heavy_brier,-0.029587973916601288,-0.03505201595996968,-0.024688611197390964,2000,data_month,72
+weekly_to_psm,ridge_logistic_minus_series_median,signed_mae_pct,-0.06908596658348315,-0.1376279685114934,-0.0013570527453593188,2000,data_month,72
+weekly_to_psm,ridge_logistic_minus_series_median,heavy_brier,-0.0036909046936779402,-0.007990919669203992,0.0006663263538762553,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_series_median,signed_mae_pct,-0.08622667042491668,-0.1611253341487156,-0.015986353401492497,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_series_median,heavy_brier,-0.0031084088037192452,-0.007773969498904764,0.0015288335943505619,2000,data_month,72
+weekly_to_psm,ridge_logistic_minus_series_month_mean,signed_mae_pct,-0.11772633626308934,-0.26654954724956476,0.019972545725989416,2000,data_month,72
+weekly_to_psm,ridge_logistic_minus_series_month_mean,heavy_brier,-0.013002386326699034,-0.02306133910293244,-0.0029105995864357917,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_series_month_mean,signed_mae_pct,-0.16275445648899722,-0.3123437201573962,-0.013874594957376757,2000,data_month,72
+weekly_to_final,ridge_logistic_minus_series_month_mean,heavy_brier,-0.014013676546963899,-0.022847866287472044,-0.0050611681661882416,2000,data_month,72

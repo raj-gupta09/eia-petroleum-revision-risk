@@ -1,0 +1,2 @@
+analysis_status,source_used,standardized_rows,revision_records,headline_metric_rows,validation_issue_rows,verified_anchor_rows,verified_defect_rows_condensed,scope_series_geographies
+row_level_analysis_completed,data/input/vintage_join.csv,165,495,3,0,9,9,43

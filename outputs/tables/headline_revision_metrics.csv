@@ -1,0 +1,4 @@
+series_id,product,geography,unit,leg,n,mean_revision,mean_abs_revision,median_revision,median_abs_revision,p90_abs_revision,min_revision,max_revision,mean_revision_pct_of_later,mape_early_vs_later_pct,median_abs_pct,share_revised_up,share_revised_down,share_unchanged,bias_t_stat_pct,bias_p_normal_approx
+crude_commercial_stocks_us,Commercial crude oil stocks excluding SPR,US,million barrels,psm_to_final,165,-9.766097,10.389188,-0.177,0.842,30.336,-32.849,3.445,-2.627649,2.76082,0.188365,0.430303,0.569697,0,-9.189914,0
+crude_commercial_stocks_us,Commercial crude oil stocks excluding SPR,US,million barrels,weekly_to_final,165,-9.195024,12.519485,-2.729,6.243,29.0772,-41.659,14.148,-2.464461,3.187101,1.409316,0.369697,0.630303,0,-8.452949,0
+crude_commercial_stocks_us,Commercial crude oil stocks excluding SPR,US,million barrels,weekly_to_psm,165,0.571073,4.555242,1.189,3.514,8.4024,-42.253,13.261,0.15086,1.039724,0.818009,0.624242,0.375758,0,1.287362,0.197968

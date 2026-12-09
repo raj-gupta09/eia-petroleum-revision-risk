@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EIA Revision-Risk Explorer</title>
+<style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;margin:2rem auto;max-width:1180px;padding:0 1rem;color:#17202a}h1{margin-bottom:.25rem}.note{color:#52616f;max-width:850px}.controls{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0}input,select{padding:.55rem;border:1px solid #b8c2cc;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{border-bottom:1px solid #d9e1e8;padding:.55rem;text-align:left}th{background:#eef3f7}.score{font-weight:700}.meta{color:#52616f;margin:.6rem 0}</style></head>
+<body>
+<h1>EIA Revision-Risk Explorer</h1>
+<p class="note">Historical out-of-sample revision risk for EIA petroleum stock series, 2018-2023. Scores are average predicted heavy-revision probabilities multiplied by 100. They are not live forecasts and do not predict price direction.</p>
+<div class="controls">
+<input id="q" type="search" placeholder="Search product, geography, or season">
+<select id="leg"><option value="">All revision legs</option><option value="weekly_to_psm">Weekly to PSM</option><option value="weekly_to_final">Weekly to final</option></select>
+<select id="level"><option value="">All table levels</option></select>
+</div>
+<p class="meta" id="count"></p>
+<table><thead><tr><th>Product</th><th>Geography</th><th>Season</th><th>Leg</th><th>Risk score</th><th>Expected absolute revision</th><th>Observed heavy rate</th><th>Observed absolute revision</th><th>Out-of-sample n</th></tr></thead><tbody id="body"></tbody></table>
+<script>
+let rows=[];
+const pct=x=>(100*Number(x)).toFixed(1)+'%';
+const num=x=>Number(x).toFixed(2)+'%';
+function render(){
+ const q=document.querySelector('#q').value.toLowerCase();
+ const leg=document.querySelector('#leg').value;
+ const level=document.querySelector('#level').value;
+ const f=rows.filter(r=>(!leg||r.leg===leg)&&(!level||r.table_level===level)&&Object.values(r).join(' ').toLowerCase().includes(q));
+ document.querySelector('#count').textContent=f.length+' rows shown';
+ document.querySelector('#body').innerHTML=f.slice(0,300).map(r=>`<tr><td>${r.product}</td><td>${r.geography}</td><td>${r.season}</td><td>${r.leg==='weekly_to_psm'?'Weekly to PSM':'Weekly to final'}</td><td class="score">${r.revision_risk_score_0_100}</td><td>${num(r.mean_expected_abs_revision_pct)}</td><td>${pct(r.observed_heavy_rate)}</td><td>${num(r.observed_abs_revision_pct)}</td><td>${r.n_oos}</td></tr>`).join('');
+}
+fetch('data.json').then(r=>r.json()).then(x=>{rows=x;[...new Set(rows.map(r=>r.table_level))].sort().forEach(v=>{let o=document.createElement('option');o.value=v;o.textContent=v.replaceAll('_',' ');document.querySelector('#level').appendChild(o)});render()});
+document.querySelector('#q').oninput=render;
+document.querySelector('#leg').onchange=render;
+document.querySelector('#level').onchange=render;
+</script></body></html>

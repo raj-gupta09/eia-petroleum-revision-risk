@@ -1,0 +1,13 @@
+leg,method,definition,n_scored,direction_accuracy,flip_rate_vs_later
+weekly_to_psm,zero,consistent_vintage_pair,1918,0.8034410844629822,0.19655891553701776
+weekly_to_psm,zero,corrected_vs_prev_weekly_first,1918,0.8034410844629822,0.19655891553701776
+weekly_to_psm,series_median,consistent_vintage_pair,1918,0.8039624608967675,0.19603753910323252
+weekly_to_psm,series_median,corrected_vs_prev_weekly_first,1918,0.7982273201251303,0.2017726798748697
+weekly_to_psm,ridge_logistic,consistent_vintage_pair,1918,0.7992700729927007,0.2007299270072993
+weekly_to_psm,ridge_logistic,corrected_vs_prev_weekly_first,1918,0.8008342022940563,0.19916579770594367
+weekly_to_final,zero,consistent_vintage_pair,1919,0.7988535695674831,0.2011464304325169
+weekly_to_final,zero,corrected_vs_prev_weekly_first,1919,0.7988535695674831,0.2011464304325169
+weekly_to_final,series_median,consistent_vintage_pair,1919,0.79833246482543,0.20166753517457003
+weekly_to_final,series_median,corrected_vs_prev_weekly_first,1919,0.7972902553413236,0.20270974465867642
+weekly_to_final,ridge_logistic,consistent_vintage_pair,1919,0.7967691505992704,0.20323084940072955
+weekly_to_final,ridge_logistic,corrected_vs_prev_weekly_first,1919,0.7941636268890047,0.20583637311099534

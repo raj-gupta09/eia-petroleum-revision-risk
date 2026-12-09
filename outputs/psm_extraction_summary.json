@@ -1,0 +1,29 @@
+{
+  "cache_hits": 0,
+  "end_month": "2025-04",
+  "extraction_status_counts": {
+    "first_print": 4785
+  },
+  "issues_enumerated": 165,
+  "log_rows": 330,
+  "log_status_counts": {
+    "ok": 330
+  },
+  "network_fetches": 495,
+  "outputs": [
+    "data/intermediate/psm_stocks_long.csv",
+    "outputs/tables/psm_issue_inventory.csv",
+    "outputs/tables/psm_extraction_log.csv",
+    "outputs/psm_extraction_summary.json"
+  ],
+  "propane_derivation_counts_by_issue": {
+    "Propane + Propylene (refinery only)": 95,
+    "Propane/Propylene combined row": 70
+  },
+  "rows": 4785,
+  "rows_missing_values": 0,
+  "rows_with_values": 4785,
+  "series": 29,
+  "start_month": "2011-08",
+  "validation_warning_rows": 0
+}

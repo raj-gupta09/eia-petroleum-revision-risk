@@ -1,0 +1,7 @@
+product_group,leg,basis_consistent_sample,excluded_or_separate_sample,reason
+"commercial crude, all geographies",weekly_to_psm,all common months except 2016-07 to 2016-09,2016-07 to 2016-09,Weekly first prints included lease stocks while PSM values excluded them.
+"commercial crude, all geographies",psm_to_final,2016-07 onward,before 2016-07,Early PSM included lease stocks; PSA final excludes them throughout.
+"commercial crude, all geographies",weekly_to_final; monthly_from_weekly_to_final,2016-10 onward,before 2016-10,Weekly values included lease stocks until Oct 2016; final excludes them.
+"propane/propylene, all geographies",weekly_to_psm; weekly_to_final; monthly_from_weekly_to_final,through 2019-12 and 2020-04 to 2021-12,2020-01 to 2020-03 and 2022-01 onward,Monthly terminal-propylene removal preceded weekly removal; monthly HGL end-user storage was added Jan 2022 without a matching weekly basis.
+"propane/propylene, all geographies",psm_to_final,all common months,none,PSM and PSA use the same terminal-propylene and HGL timing by data month.
+"motor gasoline, distillate, jet fuel",all legs,all common months,none documented,No product-specific basis break is documented in the extraction plan.

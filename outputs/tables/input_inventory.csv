@@ -1,0 +1,8 @@
+filename,present_in_workspace,expected_rows,actual_rows,columns,first_data_month,last_data_month,source_location,purpose,status
+weekly_crude_stocks.csv,True,793,793,week_ending;release_date;source_file;crude_total_incl_spr_mb;crude_commercial_excl_spr_mb;spr_mb,2011-07,2026-10,Mac repo data/processed,Weekly first-release crude stocks,present
+monthly_crude_stocks.csv,True,165,165,data_month;issue;crude_total_kb;crude_commercial_kb;spr_kb;table1_total_kb;totals_match,2011-08,2025-04,Mac repo data/processed,PSM first-release crude stocks,present
+final_crude_stocks.csv,True,165,165,data_month;final_total_kb;final_commercial_kb;final_spr_kb,2011-08,2025-04,Mac repo data/processed,Final crude stocks,present
+vintage_join.csv,True,165,165,data_month;psm_issue;weekly_week_ending;weekly_release_date;weekly_commercial_mb;psm_commercial_mb;final_commercial_mb;weekly_total_mb;psm_total_mb;final_total_mb;revision_commercial_mb;revision_commercial_pct;revision_total_mb;revision_psm_final_mb;revision_weekly_final_mb,2011-08,2025-04,Mac repo data/processed,Crude vintage join and revision columns,present
+defect_catalogue.csv,True,12,12,id;date_or_period;defect_type;series_affected;description;magnitude;source;verification_status,,,Mac repo outputs,Full defect catalogue,present
+block5_stats.csv,True,9,9,leg;sample;n;mean_mb;mean_abs_mb;median_mb;min_mb;max_mb,,,Mac repo outputs,Crude revision summary statistics,present
+expanded_vintage_join.csv,False,,,,,,To be built from public EIA archives,Standardized product/PADD vintage join,missing

@@ -1,0 +1,31 @@
+product,leg,sample_basis,unit,mape_US,n_US,mape_PADD 1,n_PADD 1,mape_PADD 2,n_PADD 2,mape_PADD 3,n_PADD 3,mape_PADD 4,n_PADD 4,mape_PADD 5,n_PADD 5,mape_PADD 4+5,n_PADD 4+5
+Commercial crude oil stocks excluding SPR,psm_to_final,all_months,million barrels,3.047614,149,1.615067,149,1.602147,149,4.504879,149,8.171424,149,0.567131,149,,
+Commercial crude oil stocks excluding SPR,psm_to_final,basis_consistent,million barrels,0.150274,90,1.331967,90,0.175344,90,0.209585,90,0.54705,90,0.139385,90,,
+Commercial crude oil stocks excluding SPR,weekly_to_final,all_months,million barrels,3.44205,149,6.367612,149,1.849293,149,5.274359,149,8.729136,149,2.487896,149,,
+Commercial crude oil stocks excluding SPR,weekly_to_final,basis_consistent,million barrels,0.901319,87,7.13313,87,1.13582,87,1.457356,87,1.978572,87,2.393186,87,,
+Commercial crude oil stocks excluding SPR,weekly_to_psm,all_months,million barrels,1.037649,161,6.031942,161,1.20409,161,1.643178,161,2.304432,161,2.240228,161,,
+Commercial crude oil stocks excluding SPR,weekly_to_psm,basis_consistent,million barrels,0.918641,158,5.99562,158,1.17434,158,1.493095,158,1.942517,158,2.218735,158,,
+Total motor gasoline stocks,psm_to_final,all_months,million barrels,0.210537,149,0.230977,149,0.223179,149,0.403869,149,0.18424,149,0.123538,149,,
+Total motor gasoline stocks,psm_to_final,basis_consistent,million barrels,0.210537,149,0.230977,149,0.223179,149,0.403869,149,0.18424,149,0.123538,149,,
+Total motor gasoline stocks,weekly_to_final,all_months,million barrels,1.49737,149,2.413068,149,1.680624,149,1.953668,149,2.770916,149,2.274602,149,,
+Total motor gasoline stocks,weekly_to_final,basis_consistent,million barrels,1.49737,149,2.413068,149,1.680624,149,1.953668,149,2.770916,149,2.274602,149,,
+Total motor gasoline stocks,weekly_to_psm,all_months,million barrels,1.471008,161,2.300338,161,1.613343,161,1.953354,161,2.833041,161,2.310545,161,,
+Total motor gasoline stocks,weekly_to_psm,basis_consistent,million barrels,1.471008,161,2.300338,161,1.613343,161,1.953354,161,2.833041,161,2.310545,161,,
+Distillate fuel oil stocks,psm_to_final,all_months,million barrels,0.26263,149,0.411905,149,0.223713,149,0.491218,149,0.15515,149,0.239792,149,,
+Distillate fuel oil stocks,psm_to_final,basis_consistent,million barrels,0.26263,149,0.411905,149,0.223713,149,0.491218,149,0.15515,149,0.239792,149,,
+Distillate fuel oil stocks,weekly_to_final,all_months,million barrels,2.253188,149,3.003187,149,3.160747,149,3.171174,149,4.0706,149,3.727674,149,,
+Distillate fuel oil stocks,weekly_to_final,basis_consistent,million barrels,2.253188,149,3.003187,149,3.160747,149,3.171174,149,4.0706,149,3.727674,149,,
+Distillate fuel oil stocks,weekly_to_psm,all_months,million barrels,2.265479,161,2.97454,161,3.202667,161,3.179766,161,4.221719,161,3.585595,161,,
+Distillate fuel oil stocks,weekly_to_psm,basis_consistent,million barrels,2.265479,161,2.97454,161,3.202667,161,3.179766,161,4.221719,161,3.585595,161,,
+Kerosene-type jet fuel stocks,psm_to_final,all_months,million barrels,0.342989,149,0.286438,149,0.201935,149,0.729039,149,0.411806,149,0.212706,149,,
+Kerosene-type jet fuel stocks,psm_to_final,basis_consistent,million barrels,0.342989,149,0.286438,149,0.201935,149,0.729039,149,0.411806,149,0.212706,149,,
+Kerosene-type jet fuel stocks,weekly_to_final,all_months,million barrels,1.941443,149,5.797947,149,3.450294,149,5.205285,149,6.354997,149,3.239732,149,,
+Kerosene-type jet fuel stocks,weekly_to_final,basis_consistent,million barrels,1.941443,149,5.797947,149,3.450294,149,5.205285,149,6.354997,149,3.239732,149,,
+Kerosene-type jet fuel stocks,weekly_to_psm,all_months,million barrels,1.910073,161,5.894971,161,3.347652,161,5.199987,161,6.542844,161,3.295974,161,,
+Kerosene-type jet fuel stocks,weekly_to_psm,basis_consistent,million barrels,1.910073,161,5.894971,161,3.347652,161,5.199987,161,6.542844,161,3.295974,161,,
+Propane/propylene stocks,psm_to_final,all_months,million barrels,1.41136,149,0.624644,149,0.464734,149,2.185203,149,,,,,2.441077,149
+Propane/propylene stocks,psm_to_final,basis_consistent,million barrels,1.41136,149,0.624644,149,0.464734,149,2.185203,149,,,,,2.441077,149
+Propane/propylene stocks,weekly_to_final,all_months,million barrels,2.959147,149,6.568942,149,3.466812,149,4.076957,149,,,,,7.489073,149
+Propane/propylene stocks,weekly_to_final,basis_consistent,million barrels,2.900238,122,6.579298,122,3.613783,122,3.964285,122,,,,,7.463708,122
+Propane/propylene stocks,weekly_to_psm,all_months,million barrels,2.432516,161,6.503585,161,3.304232,161,3.042315,161,,,,,6.566194,161
+Propane/propylene stocks,weekly_to_psm,basis_consistent,million barrels,2.335014,122,6.722398,122,3.556347,122,2.851632,122,,,,,7.282735,122

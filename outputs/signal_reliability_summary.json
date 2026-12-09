@@ -1,0 +1,194 @@
+{
+  "heavy_threshold_pct_of_weekly": {
+    "weekly_to_psm": 4.173569741619377,
+    "weekly_to_final": 4.681933842239178
+  },
+  "common_window": [
+    "2017-01",
+    "2019-12"
+  ],
+  "signal_rows": 7908,
+  "overall": {
+    "weekly_to_psm": {
+      "level": "overall",
+      "leg": "weekly_to_psm",
+      "group": "all",
+      "n": 4128,
+      "n_both_nonzero": 4121,
+      "flips": 815,
+      "flip_rate_nonzero": 0.1977675321523902,
+      "mean_abs_revision_pct": 3.286376378815209,
+      "mean_signed_revision_pct": 1.1614469749045715,
+      "heavy_rate": 0.2541182170542636
+    },
+    "weekly_to_final": {
+      "level": "overall",
+      "leg": "weekly_to_final",
+      "group": "all",
+      "n": 3780,
+      "n_both_nonzero": 3776,
+      "flips": 738,
+      "flip_rate_nonzero": 0.1954449152542373,
+      "mean_abs_revision_pct": 3.4594258774993096,
+      "mean_signed_revision_pct": 1.3021466810208742,
+      "heavy_rate": 0.23756613756613756
+    }
+  },
+  "heavy_conditional": {
+    "weekly_to_psm:heavy_revision": {
+      "level": "heavy",
+      "leg": "weekly_to_psm",
+      "group": "heavy_revision",
+      "n": 1049,
+      "n_both_nonzero": 1045,
+      "flips": 274,
+      "flip_rate_nonzero": 0.26220095693779905,
+      "mean_abs_revision_pct": 8.080841265067644,
+      "mean_signed_revision_pct": 3.1467712032522317,
+      "heavy_rate": 1.0
+    },
+    "weekly_to_psm:not_heavy": {
+      "level": "heavy",
+      "leg": "weekly_to_psm",
+      "group": "not_heavy",
+      "n": 3079,
+      "n_both_nonzero": 3076,
+      "flips": 541,
+      "flip_rate_nonzero": 0.1758777633289987,
+      "mean_abs_revision_pct": 1.6529260164641844,
+      "mean_signed_revision_pct": 0.4850568756721274,
+      "heavy_rate": 0.0
+    },
+    "weekly_to_final:heavy_revision": {
+      "level": "heavy",
+      "leg": "weekly_to_final",
+      "group": "heavy_revision",
+      "n": 898,
+      "n_both_nonzero": 895,
+      "flips": 235,
+      "flip_rate_nonzero": 0.26256983240223464,
+      "mean_abs_revision_pct": 8.655210330701635,
+      "mean_signed_revision_pct": 3.557171554025729,
+      "heavy_rate": 1.0
+    },
+    "weekly_to_final:not_heavy": {
+      "level": "heavy",
+      "leg": "weekly_to_final",
+      "group": "not_heavy",
+      "n": 2882,
+      "n_both_nonzero": 2881,
+      "flips": 503,
+      "flip_rate_nonzero": 0.17459215550156196,
+      "mean_abs_revision_pct": 1.8404756904848447,
+      "mean_signed_revision_pct": 0.5995053430755722,
+      "heavy_rate": 0.0
+    }
+  },
+  "corrected_direction_oos": [
+    {
+      "leg": "weekly_to_psm",
+      "method": "zero",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1918,
+      "direction_accuracy": 0.8034410844629822,
+      "flip_rate_vs_later": 0.19655891553701776
+    },
+    {
+      "leg": "weekly_to_psm",
+      "method": "zero",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1918,
+      "direction_accuracy": 0.8034410844629822,
+      "flip_rate_vs_later": 0.19655891553701776
+    },
+    {
+      "leg": "weekly_to_psm",
+      "method": "series_median",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1918,
+      "direction_accuracy": 0.8039624608967675,
+      "flip_rate_vs_later": 0.19603753910323252
+    },
+    {
+      "leg": "weekly_to_psm",
+      "method": "series_median",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1918,
+      "direction_accuracy": 0.7982273201251303,
+      "flip_rate_vs_later": 0.2017726798748697
+    },
+    {
+      "leg": "weekly_to_psm",
+      "method": "ridge_logistic",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1918,
+      "direction_accuracy": 0.7992700729927007,
+      "flip_rate_vs_later": 0.2007299270072993
+    },
+    {
+      "leg": "weekly_to_psm",
+      "method": "ridge_logistic",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1918,
+      "direction_accuracy": 0.8008342022940563,
+      "flip_rate_vs_later": 0.19916579770594367
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "zero",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1919,
+      "direction_accuracy": 0.7988535695674831,
+      "flip_rate_vs_later": 0.2011464304325169
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "zero",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1919,
+      "direction_accuracy": 0.7988535695674831,
+      "flip_rate_vs_later": 0.2011464304325169
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "series_median",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1919,
+      "direction_accuracy": 0.79833246482543,
+      "flip_rate_vs_later": 0.20166753517457003
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "series_median",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1919,
+      "direction_accuracy": 0.7972902553413236,
+      "flip_rate_vs_later": 0.20270974465867642
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "ridge_logistic",
+      "definition": "consistent_vintage_pair",
+      "n_scored": 1919,
+      "direction_accuracy": 0.7967691505992704,
+      "flip_rate_vs_later": 0.20323084940072955
+    },
+    {
+      "leg": "weekly_to_final",
+      "method": "ridge_logistic",
+      "definition": "corrected_vs_prev_weekly_first",
+      "n_scored": 1919,
+      "direction_accuracy": 0.7941636268890047,
+      "flip_rate_vs_later": 0.20583637311099534
+    }
+  ],
+  "bootstrap_iterations": 2000,
+  "bootstrap_seed": 20261208,
+  "definitions": [
+    "first-release change uses consecutive weekly first prints",
+    "later change uses consecutive PSM first prints or PSA final values",
+    "flip requires both changes nonzero with opposite signs",
+    "consecutive months must both be basis-consistent",
+    "reliability rank 1 is lowest mean absolute percent revision"
+  ]
+}

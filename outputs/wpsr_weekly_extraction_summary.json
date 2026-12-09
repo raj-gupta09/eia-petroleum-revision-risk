@@ -1,0 +1,24 @@
+{
+  "aligned_fallback_rows": 87,
+  "aligned_missing_rows": 0,
+  "aligned_rows": 4785,
+  "cache_hits": 2861,
+  "end_month": "2025-04",
+  "issues_enumerated": 715,
+  "log_rows": 2145,
+  "log_status_counts": {
+    "header_mismatch_skipped": 3,
+    "ok": 2142
+  },
+  "network_fetches": 0,
+  "outputs": [
+    "data/intermediate/wpsr_weekly_stocks_long.csv",
+    "data/intermediate/wpsr_weekly_stocks_monthly_aligned.csv",
+    "outputs/tables/wpsr_weekly_issue_inventory.csv",
+    "outputs/tables/wpsr_weekly_extraction_log.csv",
+    "outputs/wpsr_weekly_extraction_summary.json"
+  ],
+  "series": 29,
+  "start_month": "2011-08",
+  "weekly_rows": 20706
+}

@@ -1,0 +1,10 @@
+item,defect,series_affected,status,source
+1,Release not published during October 2013 federal government shutdown; makeup release October 21 2013,All WPSR series,Confirmed,Paper 1 manuscript Table 2
+2,Lease stocks excluded from commercial inventories with data for week ended October 7 2016; prior week restated downward by 30.632 million barrels,Crude oil stocks,Confirmed,Paper 1 manuscript Table 2
+3,Basis inconsistency across release chain July to September 2016,Crude oil stocks,Derived from dataset,Paper 1 manuscript Table 2
+4,Table 4 archived under July 3 2019 release duplicates June 26 2019 file; week ending June 28 2019 has no Table 4 first print,Crude oil stocks,Confirmed,Paper 1 manuscript Table 2
+5,Releases delayed 12 days and archived in non-standard folders for weeks ending June 17 2022 and November 3 2023,All WPSR series,Confirmed,Paper 1 manuscript Table 2
+6,Propylene held at bulk terminals excluded from propane/propylene stocks from week ending April 10 2020; volumes removed from current data back to January 2 2015,Propane/propylene stocks,Confirmed,Paper 1 manuscript Table 2
+7,Minor reprint of total crude oil stocks in April 10 2020 release from 1138.590 to 1138.585 million barrels,Crude oil stocks,Confirmed,Paper 1 manuscript Table 2
+8,Archive format drift in 2011 including weekly html pages and October-November 2011 PSM txt folder,All series,Confirmed,Paper 1 manuscript Table 2
+9,PSM PDF and CSV files discontinued after June 2025 issue,All PSM series,Confirmed,Paper 1 manuscript Table 2

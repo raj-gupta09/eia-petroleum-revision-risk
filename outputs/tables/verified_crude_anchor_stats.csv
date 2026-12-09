@@ -1,0 +1,10 @@
+leg,sample,n,mean_mb,mean_abs_mb,median_mb,min_mb,max_mb,source
+weekly_to_psm,full sample,165,0.571,4.555,1.189,-42.253,13.261,Paper 1 manuscript Table 3
+weekly_to_psm,basis-consistent,162,1.233,3.989,1.364,-11.384,13.261,Paper 1 manuscript Table 3
+weekly_to_psm,basis break,3,-35.154,35.154,-32.533,-42.253,-30.677,Paper 1 manuscript Table 3
+psm_to_final,full sample,165,-9.766,10.389,-0.177,-32.849,3.445,Paper 1 manuscript Table 3
+psm_to_final,basis-consistent,106,0.321,0.649,0.313,-2.581,3.445,Paper 1 manuscript Table 3
+psm_to_final,basis break,59,-27.888,27.888,-28.263,-32.849,-19.870,Paper 1 manuscript Table 3
+weekly_to_final,full sample,165,-9.195,12.519,-2.729,-41.659,14.148,Paper 1 manuscript Table 3
+weekly_to_final,basis-consistent,103,1.282,4.044,1.083,-10.752,14.148,Paper 1 manuscript Table 3
+weekly_to_final,basis break,62,-26.600,26.600,-26.198,-41.659,-14.791,Paper 1 manuscript Table 3

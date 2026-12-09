@@ -1,0 +1,19 @@
+check,status,detail
+weekly_crude_stocks.csv row count,pass,793 rows; expected 793
+monthly_crude_stocks.csv row count,pass,165 rows; expected 165
+final_crude_stocks.csv row count,pass,165 rows; expected 165
+vintage_join.csv row count,pass,165 rows; expected 165
+defect_catalogue.csv row count,pass,12 rows; expected 12
+block5_stats.csv row count,pass,9 rows; expected 9
+Weekly distinct week-ending dates,pass,793 distinct of 793
+Weekly numeric completeness,pass,"No missing total, commercial, or SPR values"
+Monthly totals_match,pass,Counter({'True': 165})
+Vintage months match monthly and final,pass,"165 months, 2011-08 through 2025-04"
+Vintage PSM values match monthly file,pass,Maximum absolute difference 0 million barrels
+Vintage final values match final file,pass,Maximum absolute difference 0 million barrels
+Vintage weekly values match weekly file,pass,All 165 aligned weekly values match exactly
+Revision arithmetic,pass,"Weekly-to-PSM, PSM-to-final, and weekly-to-final identities checked"
+Defect catalogue IDs,pass,D-001 through D-012
+Block 5 statistics recomputation,pass,Maximum difference from rounded file values 0.000500
+Weekly source_file portability,warning,793 rows contain a local Mac path; replace with a public archive reference before dataset release
+Defect verification status,pass,Pending source check: none

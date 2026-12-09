@@ -1,0 +1,42 @@
+{
+  "cache_hits": 39,
+  "end_month": "2024-12",
+  "extraction_status_counts": {
+    "final": 4321,
+    "missing_table_pdf": 348
+  },
+  "final_crude_foundation_comparison": {
+    "max_abs_diff_thousand_barrels": 0.0,
+    "mismatched_months": [],
+    "months_compared": 149,
+    "status": "compared"
+  },
+  "log_rows": 55,
+  "log_status_counts": {
+    "csv_exe_link_refused": 26,
+    "missing_table_pdf": 2,
+    "ok": 26,
+    "volume_index_fetch_failed": 1
+  },
+  "months": 161,
+  "network_fetches": 0,
+  "outputs": [
+    "data/intermediate/psa_final_stocks_long.csv",
+    "outputs/tables/psa_volume_inventory.csv",
+    "outputs/tables/psa_extraction_log.csv",
+    "outputs/psa_extraction_summary.json"
+  ],
+  "propane_derivation_counts_by_month": {
+    "Propane + Propylene (refinery only)": 96,
+    "Propane/Propylene combined row": 53,
+    "propane/propylene row form not resolved": 12
+  },
+  "rows": 4669,
+  "rows_missing_values": 348,
+  "rows_with_values": 4321,
+  "series": 29,
+  "start_month": "2011-08",
+  "unresolved_final_months": "2025-01 to 2025-04 (no PSA volume; basis undocumented)",
+  "validation_warning_rows": 0,
+  "volumes_enumerated": 14
+}

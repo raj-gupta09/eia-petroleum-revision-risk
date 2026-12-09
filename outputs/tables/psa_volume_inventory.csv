@@ -1,0 +1,15 @@
+psa_volume_year,first_data_month,last_data_month,index_url,archive_folder,volume_status,detail
+2011,2011-08,2011-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2011/psa_volume2_2011.php,2011,index_resolved,
+2012,2012-01,2012-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2012/psa_volume2_2012.php,2012,index_resolved,
+2013,2013-01,2013-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2013/psa_volume2_2013.php,2013,index_resolved,
+2014,2014-01,2014-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2014/psa_volume2_2014.php,2014,index_resolved,
+2015,2015-01,2015-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2015/psa_volume2_2015.php,2015,index_resolved,
+2016,2016-01,2016-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2016/psa_volume2_2016.php,2016,index_resolved,
+2017,2017-01,2017-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2017/psa_volume2_2017.php,2017,index_resolved,
+2018,2018-01,2018-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2018/psa_volume2_2018.php,2018,index_resolved,
+2019,2019-01,2019-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2019/psa_volume2_2019.php,2019,index_resolved,
+2020,2020-01,2020-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2020/psa_volume2_2020.php,2020,index_resolved,
+2021,2021-01,2021-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2021/psa_volume2_2021.php,2021,index_resolved,
+2022,2022-01,2022-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2022/psa_volume2_2022.php,2022,index_resolved,
+2023,2023-01,2023-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2023/psa_volume2_2023.php,2023,index_resolved,
+2024,2024-01,2024-12,https://www.eia.gov/petroleum/supply/annual/volume2/archive/2024/psa_volume2_2024.php,2024,volume_index_fetch_failed,Not in cache and network execution is disabled: https://www.eia.gov/petroleum/supply/annual/volume2/archive/2024/psa_volume2_2024.php (expected /home/hatch/workspace/goals/become-a-top-1-software-engineer/files/geoenergy-paper-1/data/raw/psa/petroleum/supply/annual/volume2/archive/2024/psa_volume2_2024.php)

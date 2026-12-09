@@ -1,0 +1,104 @@
+{
+  "analysis_status": "row_level_analysis_completed",
+  "source_used": "data/input/vintage_join.csv",
+  "input_inventory": [
+    {
+      "filename": "weekly_crude_stocks.csv",
+      "present_in_workspace": true,
+      "expected_rows": 793,
+      "actual_rows": 793,
+      "columns": "week_ending;release_date;source_file;crude_total_incl_spr_mb;crude_commercial_excl_spr_mb;spr_mb",
+      "first_data_month": "2011-07",
+      "last_data_month": "2026-10",
+      "source_location": "Mac repo data/processed",
+      "purpose": "Weekly first-release crude stocks",
+      "status": "present"
+    },
+    {
+      "filename": "monthly_crude_stocks.csv",
+      "present_in_workspace": true,
+      "expected_rows": 165,
+      "actual_rows": 165,
+      "columns": "data_month;issue;crude_total_kb;crude_commercial_kb;spr_kb;table1_total_kb;totals_match",
+      "first_data_month": "2011-08",
+      "last_data_month": "2025-04",
+      "source_location": "Mac repo data/processed",
+      "purpose": "PSM first-release crude stocks",
+      "status": "present"
+    },
+    {
+      "filename": "final_crude_stocks.csv",
+      "present_in_workspace": true,
+      "expected_rows": 165,
+      "actual_rows": 165,
+      "columns": "data_month;final_total_kb;final_commercial_kb;final_spr_kb",
+      "first_data_month": "2011-08",
+      "last_data_month": "2025-04",
+      "source_location": "Mac repo data/processed",
+      "purpose": "Final crude stocks",
+      "status": "present"
+    },
+    {
+      "filename": "vintage_join.csv",
+      "present_in_workspace": true,
+      "expected_rows": 165,
+      "actual_rows": 165,
+      "columns": "data_month;psm_issue;weekly_week_ending;weekly_release_date;weekly_commercial_mb;psm_commercial_mb;final_commercial_mb;weekly_total_mb;psm_total_mb;final_total_mb;revision_commercial_mb;revision_commercial_pct;revision_total_mb;revision_psm_final_mb;revision_weekly_final_mb",
+      "first_data_month": "2011-08",
+      "last_data_month": "2025-04",
+      "source_location": "Mac repo data/processed",
+      "purpose": "Crude vintage join and revision columns",
+      "status": "present"
+    },
+    {
+      "filename": "defect_catalogue.csv",
+      "present_in_workspace": true,
+      "expected_rows": 12,
+      "actual_rows": 12,
+      "columns": "id;date_or_period;defect_type;series_affected;description;magnitude;source;verification_status",
+      "first_data_month": "",
+      "last_data_month": "",
+      "source_location": "Mac repo outputs",
+      "purpose": "Full defect catalogue",
+      "status": "present"
+    },
+    {
+      "filename": "block5_stats.csv",
+      "present_in_workspace": true,
+      "expected_rows": 9,
+      "actual_rows": 9,
+      "columns": "leg;sample;n;mean_mb;mean_abs_mb;median_mb;min_mb;max_mb",
+      "first_data_month": "",
+      "last_data_month": "",
+      "source_location": "Mac repo outputs",
+      "purpose": "Crude revision summary statistics",
+      "status": "present"
+    },
+    {
+      "filename": "expanded_vintage_join.csv",
+      "present_in_workspace": false,
+      "expected_rows": "",
+      "actual_rows": "",
+      "columns": "",
+      "first_data_month": "",
+      "last_data_month": "",
+      "source_location": "To be built from public EIA archives",
+      "purpose": "Standardized product/PADD vintage join",
+      "status": "missing"
+    }
+  ],
+  "scope_series_geographies": 43,
+  "verified_anchor_rows": 9,
+  "verified_defect_rows_condensed": 9,
+  "standardized_rows": 165,
+  "revision_records": 495,
+  "validation_issues": [],
+  "figures": [
+    "outputs/figures/verified_crude_anchor_mean_abs_revision.pdf",
+    "outputs/figures/verified_crude_anchor_mean_abs_revision.png",
+    "outputs/figures/revision_time_series.pdf",
+    "outputs/figures/revision_time_series.png",
+    "outputs/figures/seasonality_mape.pdf",
+    "outputs/figures/seasonality_mape.png"
+  ]
+}
