@@ -23,3 +23,6 @@ The `site/` folder is static HTML, JavaScript, and JSON. It can be hosted free w
 
 ## Data note
 Source data are public EIA publications. No employer data, confidential information, or API keys are included.
+
+## License
+Code is licensed under the MIT License. The derived dataset and generated data tables are licensed under CC BY 4.0. See `LICENSE` and `DATA_LICENSE.md`.
