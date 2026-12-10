@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+data/raw/
+data/intermediate/
+.DS_Store
