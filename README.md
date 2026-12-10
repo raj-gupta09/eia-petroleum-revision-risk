@@ -1,6 +1,10 @@
 # Revision risk in first-release petroleum statistics
 
+[![DOI](https://zenodo.org/badge/github/1489244041.svg)](https://doi.org/10.5281/zenodo.25030769)
+
 Code, derived data, and browser application for Rajkumar Gupta's study of EIA petroleum stock revisions by product and PADD.
+
+Archived release v1.0.0 DOI: https://doi.org/10.5281/zenodo.25030770
 
 ## Contents
 - `src/eia_revision_risk/` analysis and extraction code

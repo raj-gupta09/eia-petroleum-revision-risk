@@ -5,3 +5,8 @@ authors:
     given-names: Rajkumar
     orcid: "https://orcid.org/0009-0002-4679-7855"
 license: MIT
+version: 1.0.0
+date-released: 2026-12-09
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25030770
